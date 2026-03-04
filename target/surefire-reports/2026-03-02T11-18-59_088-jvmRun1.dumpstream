@@ -1,0 +1,24 @@
+# Created at 2026-03-02T11:19:02.350
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '#'.
+
+# Created at 2026-03-02T11:19:02.351
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '# There is insufficient memory for the Java Runtime Environment to continue.'.
+
+# Created at 2026-03-02T11:19:02.352
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '# Native memory allocation (malloc) failed to allocate 1220896 bytes. Error detail: Chunk::new'.
+
+# Created at 2026-03-02T11:19:02.353
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '# An error report file with more information is saved as:'.
+
+# Created at 2026-03-02T11:19:02.468
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '# D:\Antigravity-workspace\IssueTrackerAutomation\hs_err_pid31232.log'.
+
+# Created at 2026-03-02T11:19:02.477
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '#'.
+
+# Created at 2026-03-02T11:19:02.478
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '# Compiler replay data is saved as:'.
+
+# Created at 2026-03-02T11:19:02.501
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '# D:\Antigravity-workspace\IssueTrackerAutomation\replay_pid31232.log'.
+

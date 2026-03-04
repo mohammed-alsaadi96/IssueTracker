@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [IssueTrackerSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.issuetracker.utils.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="LoginTests(failed)" verbose="0">
+    <classes>
+      <class name="com.issuetracker.tests.LoginTest">
+        <methods>
+          <include name="testSuperAdminLogin"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="testAdminLogin"/>
+          <include name="testClientLogin"/>
+          <include name="testRolePermissionsAccess"/>
+        </methods>
+      </class> <!-- com.issuetracker.tests.LoginTest -->
+      <class name="com.issuetracker.tests.IssueTrackerTests">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testCreateProjectAsSuperAdmin"/>
+          <include name="testCreateTicketAsAdmin"/>
+          <include name="setUp"/>
+          <include name="testSuperAdminPermissions"/>
+          <include name="testCreateUserAsSuperAdmin"/>
+        </methods>
+      </class> <!-- com.issuetracker.tests.IssueTrackerTests -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+</suite> <!-- Failed suite [IssueTrackerSuite] -->

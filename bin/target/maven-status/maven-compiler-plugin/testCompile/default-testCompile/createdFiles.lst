@@ -1,0 +1,4 @@
+com\issuetracker\tests\IssueTrackerTests.class
+com\issuetracker\base\BaseTest.class
+com\issuetracker\tests\LoginTest.class
+com\issuetracker\utils\TestListener.class

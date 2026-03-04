@@ -1,0 +1,10 @@
+com\issuetracker\pages\manage_client\ManageClientPage.class
+com\issuetracker\pages\common\DashboardPage.class
+com\issuetracker\pages\manage_project\ManageProjectPage.class
+com\issuetracker\pages\common\LoginPage.class
+com\issuetracker\pages\manage_notification\ManageNotificationPage.class
+com\issuetracker\pages\common\NavigationBar.class
+com\issuetracker\pages\manage_archive\ManageArchivePage.class
+com\issuetracker\pages\manage_issue\ManageIssuePage.class
+com\issuetracker\utils\ScreenshotUtils.class
+com\issuetracker\pages\manage_user\ManageUserPage.class
